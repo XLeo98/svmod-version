@@ -1,1 +1,1 @@
-{"app":"com.svmod.manager.lite","versionCode":481,"versionName":"10.08.00","url":"https://aka.doubaocdn.com/s/nT4iIpRLBV","notes":"设置-关于里加了检查更新；启动时静默检查，有新版本才弹窗"}
+{"app":"com.svmod.manager.lite","versionCode":482,"versionName":"10.09.00","url":"https://aka.doubaocdn.com/s/n8aEmH3uk7","notes":"更新源换成 GitHub 官方仓库，走 CDN 加速；连不上会自动换线路"}

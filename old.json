@@ -1,1 +1,1 @@
-{"app":"com.svmod.manager","versionCode":357,"versionName":"9.72.00","url":"https://aka.doubaocdn.com/s/TGkdVjzSOc","notes":"我的页右上角加了更新按钮；启动时静默检查，有新版本才弹窗"}
+{"app":"com.svmod.manager","versionCode":358,"versionName":"9.73.00","url":"https://aka.doubaocdn.com/s/VUZFy5feRJ","notes":"更新源换成 GitHub 官方仓库，走 CDN 加速；连不上会自动换线路"}
